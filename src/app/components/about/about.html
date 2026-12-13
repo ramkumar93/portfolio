@@ -1,30 +1,30 @@
 <section class="about section" id="about">
   <div class="container">
     <div class="section-header">
-      <span class="section-label">Profile Overview</span>
-      <h2 class="section-title">About <span class="accent">Ramkumar</span></h2>
-      <p class="section-desc">Engineering leadership, distributed systems design, and full-stack software delivery.</p>
+      <span class="section-label">{{ about.sectionLabel }}</span>
+      <h2 class="section-title">About <span class="accent">{{ firstName }}</span></h2>
+      <p class="section-desc">{{ about.sectionSubtitle }}</p>
     </div>
 
     <div class="about-grid">
       <div class="about-card profile-card">
         <div class="profile-avatar">
-          <img src="profile.jpg" alt="Ramkumar Ketti Moorthy" class="profile-img">
+          <img [src]="profile.photoPath" [alt]="profile.name" class="profile-img">
         </div>
-        <h3 class="profile-name">Ramkumar Ketti Moorthy</h3>
-        <p class="profile-title">Full Stack Engineer</p>
+        <h3 class="profile-name">{{ profile.name }}</h3>
+        <p class="profile-title">{{ profile.title }}</p>
         <div class="profile-meta">
           <div class="meta-item">
             <span class="meta-label">Location</span>
-            <span class="meta-val">Dallas, Texas</span>
+            <span class="meta-val">{{ profile.locationFull }}</span>
           </div>
           <div class="meta-item">
             <span class="meta-label">Total Experience</span>
-            <span class="meta-val">11+ Years</span>
+            <span class="meta-val">{{ profile.experienceYears }}</span>
           </div>
           <div class="meta-item">
             <span class="meta-label">Current Role</span>
-            <span class="meta-val">IBM (Full Stack Engineer)</span>
+            <span class="meta-val">{{ profile.currentCompany }} ({{ profile.title }})</span>
           </div>
         </div>
       </div>

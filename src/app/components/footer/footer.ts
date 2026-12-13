@@ -1,5 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
+import { ResumeDataService } from '../../services/resume-data.service';
 
 @Component({
   selector: 'app-footer',
@@ -8,6 +9,8 @@ import { CommonModule } from '@angular/common';
   styleUrl: './footer.scss'
 })
 export class FooterComponent {
+  private readonly resumeData = inject(ResumeDataService);
+  readonly profile = this.resumeData.profile;
   currentYear = new Date().getFullYear();
 
   navLinks = [

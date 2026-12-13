@@ -1,5 +1,6 @@
-import { Component, OnInit, OnDestroy } from '@angular/core';
+import { Component, OnInit, OnDestroy, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
+import { ResumeDataService } from '../../services/resume-data.service';
 
 @Component({
   selector: 'app-hero',
@@ -8,21 +9,21 @@ import { CommonModule } from '@angular/common';
   styleUrl: './hero.scss'
 })
 export class HeroComponent implements OnInit, OnDestroy {
+  private readonly resumeData = inject(ResumeDataService);
+  readonly profile = this.resumeData.profile;
+  readonly hero = this.resumeData.hero;
+
   displayedTitle = '';
-  private titles = [
-    'Full Stack Engineer',
-    'Distributed Microservices Architect',
-    'Java & Spring Boot Specialist',
-    'Cloud & DevOps Engineer (GCP / AWS)',
-    'Angular & Modern Frontend Specialist'
-  ];
+  private readonly titles = this.hero.rotatingTitles;
   private titleIndex = 0;
   private charIndex = 0;
   private isDeleting = false;
-  private timer: any;
+  private timer: ReturnType<typeof setTimeout> | undefined;
 
   ngOnInit(): void {
-    this.startTypewriter();
+    if (this.titles.length > 0) {
+      this.startTypewriter();
+    }
   }
 
   ngOnDestroy(): void {

@@ -1,6 +1,6 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
 import { CommonModule } from '@angular/common';
-import { ResumeDataService, Stat } from '../../services/resume-data.service';
+import { ResumeDataService } from '../../services/resume-data.service';
 
 @Component({
   selector: 'app-about',
@@ -9,11 +9,10 @@ import { ResumeDataService, Stat } from '../../services/resume-data.service';
   styleUrl: './about.scss'
 })
 export class AboutComponent {
-  stats: Stat[];
-  summary: string;
-
-  constructor(private resumeData: ResumeDataService) {
-    this.stats = this.resumeData.stats;
-    this.summary = this.resumeData.summary;
-  }
+  private readonly resumeData = inject(ResumeDataService);
+  readonly profile = this.resumeData.profile;
+  readonly firstName = this.resumeData.firstName;
+  readonly about = this.resumeData.about;
+  readonly stats = this.resumeData.stats;
+  readonly summary = this.resumeData.summary;
 }

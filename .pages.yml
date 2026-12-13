@@ -1,0 +1,163 @@
+media:
+  input: public
+  output: ""
+
+content:
+  - name: portfolio
+    label: Portfolio Content
+    path: src/app/data/portfolio.json
+    type: file
+    fields:
+      - name: profile
+        label: Profile & Contact
+        type: object
+        fields:
+          - name: name
+            label: Full Name
+            type: string
+          - name: title
+            label: Job Title
+            type: string
+          - name: currentCompany
+            label: Current Company
+            type: string
+          - name: statusText
+            label: Hero Status Badge
+            type: string
+          - name: location
+            label: Short Location (e.g. Dallas, TX)
+            type: string
+          - name: locationFull
+            label: Full Location (e.g. Dallas, Texas)
+            type: string
+          - name: experienceYears
+            label: Experience Duration (e.g. 11+ Years)
+            type: string
+          - name: email
+            label: Email
+            type: string
+          - name: linkedin
+            label: LinkedIn Display Text
+            type: string
+          - name: linkedinUrl
+            label: LinkedIn URL
+            type: string
+          - name: photoPath
+            label: Profile Photo Filename (in public/)
+            type: string
+          - name: resumePdfPath
+            label: Resume PDF Filename (in public/)
+            type: string
+          - name: pageTitle
+            label: Browser Tab Title
+            type: string
+          - name: metaDescription
+            label: SEO Meta Description
+            type: text
+      - name: hero
+        label: Hero Section
+        type: object
+        fields:
+          - name: rotatingTitles
+            label: Rotating Titles
+            type: string
+            list: true
+          - name: description
+            label: Hero Bio
+            type: text
+      - name: about
+        label: About & Highlights
+        type: object
+        fields:
+          - name: sectionLabel
+            label: Section Label
+            type: string
+          - name: sectionSubtitle
+            label: Section Subtitle
+            type: string
+          - name: summary
+            label: Executive Summary
+            type: text
+          - name: stats
+            label: Key Metrics
+            type: object
+            list: true
+            fields:
+              - name: value
+                label: Value
+                type: string
+              - name: label
+                label: Label
+                type: string
+      - name: skillCategories
+        label: Skills
+        type: object
+        list: true
+        fields:
+          - name: category
+            label: Category Name
+            type: string
+          - name: skills
+            label: Skills
+            type: string
+            list: true
+      - name: experiences
+        label: Work Experience
+        type: object
+        list: true
+        fields:
+          - name: company
+            label: Company
+            type: string
+          - name: role
+            label: Role
+            type: string
+          - name: period
+            label: Date Range
+            type: string
+          - name: location
+            label: Location
+            type: string
+          - name: current
+            label: Current Role
+            type: boolean
+          - name: bullets
+            label: Achievements
+            type: text
+            list: true
+      - name: education
+        label: Education
+        type: object
+        fields:
+          - name: institution
+            label: Institution
+            type: string
+          - name: degree
+            label: Degree
+            type: string
+          - name: field
+            label: Field of Study
+            type: string
+          - name: gpa
+            label: GPA
+            type: string
+          - name: year
+            label: Graduation Year
+            type: string
+      - name: certifications
+        label: Certifications
+        type: object
+        list: true
+        fields:
+          - name: name
+            label: Certification Name
+            type: string
+          - name: issuer
+            label: Issuer
+            type: string
+          - name: icon
+            label: Icon
+            type: string
+          - name: color
+            label: Accent Color (Hex)
+            type: string

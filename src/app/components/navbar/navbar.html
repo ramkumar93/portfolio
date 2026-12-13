@@ -2,11 +2,11 @@
   <div class="container">
     <div class="brand" (click)="scrollTo('hero')">
       <div class="brand-photo">
-        <img src="profile.jpg" alt="Ramkumar Ketti Moorthy" class="brand-img">
+        <img [src]="profile.photoPath" [alt]="profile.name" class="brand-img">
       </div>
       <div class="brand-details">
-        <span class="brand-name">Ramkumar Ketti Moorthy</span>
-        <span class="brand-role">Full Stack Engineer</span>
+        <span class="brand-name">{{ profile.name }}</span>
+        <span class="brand-role">{{ profile.title }}</span>
       </div>
     </div>
 
@@ -15,7 +15,7 @@
         @for (link of navLinks; track link.id) {
           <a (click)="scrollTo(link.id)" class="nav-link">{{ link.label }}</a>
         }
-        <a href="Ramkumar_Ketti_Moorthy_Resume.pdf" download="Ramkumar_Ketti_Moorthy_Resume.pdf" target="_blank" class="nav-resume-btn">
+        <a [href]="profile.resumePdfPath" [attr.download]="profile.resumePdfPath" target="_blank" class="nav-resume-btn">
           Resume
         </a>
       </nav>
