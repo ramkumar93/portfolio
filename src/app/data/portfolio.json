@@ -63,7 +63,7 @@
     },
     {
       "category": "Tools & Others",
-      "skills": ["REST/SOAP", "Agile", "JUnit", "Dynatrace", "Splunk", "Kafka", "GraphQL", "IntelliJ", "Eclipse", "VS Code", "GitHub", "Maven", "Apache Tomcat", "Nginx", "SonarQube", "Figma"]
+      "skills": ["REST/SOAP", "Agile", "JUnit", "Kafka", "Dynatrace", "Splunk", "GraphQL", "IntelliJ", "Eclipse", "VS Code", "GitHub", "Maven", "Apache Tomcat", "Nginx", "SonarQube", "Figma"]
     }
   ],
   "experiences": [
