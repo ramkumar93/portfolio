@@ -27,8 +27,8 @@
   },
   "about": {
     "sectionLabel": "Profile Overview",
-    "sectionSubtitle": "Engineering leadership, distributed systems design, and full-stack software delivery.",
-    "summary": "Full Stack Engineer with 11+ years of experience designing and delivering scalable, high-performance frontend and backend solutions. Proficient in Java, Spring Boot, Node.js, Angular, React, and Python, with deep expertise in REST APIs, cloud platforms (Google Cloud, AWS), and event-driven distributed microservices. Harnessed AI-assisted tools to cut development time by 60%, while consistently driving performance, scalability, and reliability at enterprise scale.",
+    "sectionSubtitle": "Engineering leadership, Distributed Systems Design, and Full-Stack Software delivery.",
+    "summary": "Full Stack Engineer with 11+ years of experience designing and delivering scalable, high-performance frontend and backend solutions. Proficient in Java, Spring Boot, Node.js, Angular, React, and Python, with deep expertise in REST APIs, Cloud platforms (Google Cloud, AWS), and Event-Driven (Kafka) distributed microservices. Harnessed AI-assisted tools to cut development time by 60%, while consistently driving performance, scalability, and reliability at enterprise scale.",
     "stats": [
       { "value": "11+", "label": "Years Experience" },
       { "value": "10+", "label": "Microservices Built" },
@@ -74,15 +74,22 @@
       "location": "Dallas, Texas",
       "current": true,
       "bullets": [
-        "Architected and shipped 10+ scalable backend microservices in Java + Spring Boot, powering enterprise-scale APIs serving millions of requests per day with 99.9% uptime",
-        "Owned end-to-end development of backend features including API design, caching strategies, and database optimization, improving system scalability and reducing latency",
-        "Enhanced backend performance by implementing caching frameworks, reducing database I/O by ~60% and achieving 40–50% faster response times in high-traffic production environments",
-        "Partnered with Product Managers, Designers, and Frontend Engineers to conceptualize features with a user-first approach, ensuring seamless integrations across client and backend systems",
-        "Engineered cloud-native applications on Google Cloud and AWS with automated provisioning via Terraform, enabling faster, cost-efficient deployments",
-        "Built REST APIs and integrations with external platforms, enabling secure, real-time data synchronization across multiple applications",
-        "Mentored 5 junior developers, conducted peer code reviews, and improved team coding standards and system health",
-        "Led Angular modernization initiative, producing 20+ reusable UI components that reduced frontend development time by 25% across future product features",
-        "Strengthened production systems by remediating critical security vulnerabilities, optimizing Jenkins and GitLab CI/CD pipelines and reducing average build-to-deploy cycle time by 40%"
+        "Architected and deployed more than 10 scalable Java and Spring Boot microservices for enterprise-level APIs, supporting millions of daily requests and maintaining 99.9% uptime.",
+        "Designed and developed enterprise-grade frontend applications from the ground up using Angular, React, TypeScript, and JavaScript, establishing scalable architecture, reusable components, routing, and state management.",
+        "Designed and implemented RESTful APIs and backend services from scratch using Java, Spring Boot, and Node.js, integrating business logic, authentication, authorization, and exception handling.",
+        "Directed end-to-end feature development across frontend and backend systems, including API design, caching strategies, and database optimization, thereby enhancing scalability and reducing latency.",
+        "Improved backend performance in high-traffic production environments by implementing caching frameworks, reducing database I/O by approximately 60% and achieving 40–50% faster response times.",
+        "Developed and integrated Kafka producers and consumers within Spring Boot applications to support event publishing, consumption, and asynchronous data processing.",
+        "Demonstrated strong hands-on experience with SQL and relational databases, including writing complex SQL queries, joins, subqueries, and database integrations, optimizing application performance through indexing and query execution analysis.",
+        "Implemented data persistence and transaction management using Spring Data JPA, Hibernate, and ORM frameworks, ensuring data integrity and efficient database operations.",
+        "Collaborated with Product Managers, Designers, and Frontend Engineers to conceptualize user-centric features and ensure seamless integration between client and backend systems.",
+        "Built cloud-native applications on Google Cloud and AWS, utilizing Terraform for automated infrastructure provisioning to facilitate faster, cost-efficient deployments.",
+        "Leveraged AWS services, including S3, RDS, Lambda, API Gateway, IAM, ECS, CloudWatch, and CloudFront, to support scalable application development, deployment, storage, monitoring, and operational reliability.",
+        "Implemented automated CI/CD pipelines using GitLab CI/CD, integrating source code management, automated builds, unit testing, Docker image creation, and application deployments across multiple environments.",
+        "Engineered REST APIs and external platform integrations to facilitate secure, real-time data synchronization across multiple applications.",
+        "Led a team of seven engineers, facilitated peer code reviews, and enhanced team coding standards and overall system health.",
+        "Spearheaded the Angular modernization initiative, delivering more than 20 reusable UI components and reducing frontend development time by 25% for subsequent product features."
+
       ]
     },
     {
