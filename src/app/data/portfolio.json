@@ -135,6 +135,12 @@
       "color": "#FF9900"
     },
     {
+      "name": "AWS Certified Solutions Architect - Associate certificate",
+      "issuer": "Amazon Web Services",
+      "icon": "☁️",
+      "color": "#FF9900"
+    },
+    {
       "name": "Google Certified Associate Cloud Engineer",
       "issuer": "Google Cloud",
       "icon": "🌐",
