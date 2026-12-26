@@ -13,7 +13,7 @@ All portfolio content lives in **one single file**: `src/app/data/portfolio.json
 ### Option A: Edit Directly on GitHub (Fastest)
 1. Open [`src/app/data/portfolio.json`](src/app/data/portfolio.json) on GitHub.
 2. Click the **Edit (pencil)** icon, update any text (title, summary, skills, experience bullets, certifications, etc.), and commit to `main`.
-3. To update your resume PDF or profile photo, replace `public/Ramkumar_Ketti_Moorthy_Resume.pdf` or `public/profile.jpg` in GitHub (keeping the same filename means no code changes are needed).
+3. To update your profile photo, replace `public/profile.jpg` in GitHub (keeping the same filename means no code changes are needed).
 4. **GitHub Actions** (`.github/workflows/deploy.yml`) automatically builds and publishes your changes to `https://ramkumar93.github.io/portfolio/` within ~1–2 minutes.
 
 ### Option B: Edit with a Visual Form UI (Pages CMS)

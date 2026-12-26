@@ -15,9 +15,6 @@
         @for (link of navLinks; track link.id) {
           <a (click)="scrollTo(link.id)" class="nav-link">{{ link.label }}</a>
         }
-        <a [href]="profile.resumePdfPath" [attr.download]="profile.resumePdfPath" target="_blank" class="nav-resume-btn">
-          Resume
-        </a>
       </nav>
 
       <!-- Light / Dark Mode Toggle Button -->

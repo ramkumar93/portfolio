@@ -45,9 +45,6 @@ content:
           - name: photoPath
             label: Profile Photo Filename (in public/)
             type: string
-          - name: resumePdfPath
-            label: Resume PDF Filename (in public/)
-            type: string
           - name: pageTitle
             label: Browser Tab Title
             type: string

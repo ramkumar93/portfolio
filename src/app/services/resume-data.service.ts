@@ -13,7 +13,6 @@ export interface Profile {
   linkedin: string;
   linkedinUrl: string;
   photoPath: string;
-  resumePdfPath: string;
   pageTitle: string;
   metaDescription: string;
 }

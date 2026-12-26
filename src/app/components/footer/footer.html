@@ -15,9 +15,6 @@
         @for (link of navLinks; track link.id) {
           <a class="footer-link" (click)="scrollTo(link.id)">{{ link.label }}</a>
         }
-        <a class="footer-link" [href]="profile.resumePdfPath" [attr.download]="profile.resumePdfPath" target="_blank">
-          Download Resume (PDF)
-        </a>
       </nav>
 
       <div class="footer-contact">
