@@ -28,7 +28,7 @@
   "about": {
     "sectionLabel": "Profile Overview",
     "sectionSubtitle": "Engineering leadership, Distributed Systems Design, and Full-Stack Software delivery.",
-    "summary": "Full Stack Engineer with 11+ years of experience designing and delivering scalable, high-performance frontend and backend solutions. Proficient in Java, Spring Boot, Node.js, Angular, React, and Python, with deep expertise in REST APIs, Cloud platforms (Google Cloud, AWS), and Event-Driven (Kafka) distributed microservices. Harnessed AI-assisted tools to cut development time by 60%, while consistently driving performance, scalability, and reliability at enterprise scale.",
+    "summary": "Full Stack Engineer with 11+ years of experience designing and delivering scalable, high-performance frontend and backend solutions. Proficient in Java, Spring Boot, Node.js, Angular, React, and Python, with deep expertise in REST APIs, Cloud platforms (AWS, Google Cloud), and Event-Driven (Kafka) distributed microservices. Harnessed AI-assisted tools to cut development time by 60%, while consistently driving performance, scalability, and reliability at enterprise scale.",
     "stats": [
       { "value": "11+", "label": "Years Experience" },
       { "value": "10+", "label": "Microservices Built" },
