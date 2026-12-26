@@ -131,31 +131,36 @@
       "name": "AWS Certified AI Practitioner",
       "issuer": "Amazon Web Services",
       "icon": "☁️",
-      "color": "#FF9900"
+      "color": "#FF9900",
+      "badgeImage": "certs/aws-ai-practitioner.png"
     },
     {
       "name": "AWS Certified Solutions Architect - Associate certificate",
       "issuer": "Amazon Web Services",
       "icon": "☁️",
-      "color": "#FF9900"
+      "color": "#FF9900",
+      "badgeImage": "certs/aws-solutions-architect.png"
     },
     {
       "name": "Google Certified Associate Cloud Engineer",
       "issuer": "Google Cloud",
       "icon": "🌐",
-      "color": "#4285F4"
+      "color": "#4285F4",
+      "badgeImage": "certs/gcp-associate-cloud-engineer.png"
     },
     {
       "name": "Red Hat Certified Specialist in Containers",
       "issuer": "Red Hat",
       "icon": "🎩",
-      "color": "#EE0000"
+      "color": "#EE0000",
+      "badgeImage": "certs/redhat-containers.png"
     },
     {
       "name": "Microsoft Certified: Azure Fundamentals",
       "issuer": "Microsoft Azure",
       "icon": "⚡",
-      "color": "#0078D4"
+      "color": "#0078D4",
+      "badgeImage": "certs/azure-fundamentals.svg"
     }
   ]
 }

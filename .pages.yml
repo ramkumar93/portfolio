@@ -158,3 +158,6 @@ content:
           - name: color
             label: Accent Color (Hex)
             type: string
+          - name: badgeImage
+            label: Credential Badge Image Path (in public/)
+            type: string

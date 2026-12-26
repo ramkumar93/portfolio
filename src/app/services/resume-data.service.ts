@@ -56,6 +56,7 @@ export interface Certification {
   issuer: string;
   icon: string;
   color: string;
+  badgeImage?: string;
 }
 
 export interface Stat {
